@@ -14,7 +14,7 @@
   var KEY='sb-consent-v1',consent=null,bar=null;
   try{consent=JSON.parse(localStorage.getItem(KEY))}catch(e){}
   function apply(){
-    if(consent&&consent.media) load(); else document.getElementById('loadplayer').onclick=load;
+    if(p){ if(consent&&consent.media) load(); else document.getElementById('loadplayer').onclick=load; }
     if(window.sbMetaPixel) sbMetaPixel.apply(consent);
   }
   function save(c){consent=c;try{localStorage.setItem(KEY,JSON.stringify(c))}catch(e){} if(bar){bar.remove();bar=null} apply()}
@@ -51,7 +51,8 @@
   });
 
   function toast(t){var d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove()},2200)}
-  document.getElementById('share').onclick=function(){
+  var sh=document.getElementById('share');
+  if(sh) sh.onclick=function(){
     var u=location.origin+location.pathname;
     if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}
     else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){toast(root.dataset.lang==='en'?'Link copied':'Link kopiert')})}
