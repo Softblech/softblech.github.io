@@ -2,6 +2,24 @@
  "_hilfe": "Neueste News nach oben. Das nächste Konzert von Bandsintown wird automatisch als zweite Folie eingefügt.",
  "news": [
   {
+   "eyebrow": "Neue EP · 18.12.2026",
+   "title": "How To Feel",
+   "highlight": "Out now",
+   "image": "img/ep-how-to-feel.jpg",
+   "alt": "Cover der EP How To Feel von Anna Raoh: analoge Mehrfachbelichtung im Dunkeln",
+   "position": "50% 50%",
+   "buttons": [
+    [
+     "Anhören",
+     "#play:how-to-feel-ep"
+    ],
+    [
+     "Zur EP",
+     "how-to-feel-ep/"
+    ]
+   ]
+  },
+  {
    "eyebrow": "Neue Single · 13.11.2026",
    "title": "I Want To Be With You",
    "highlight": "Out now",

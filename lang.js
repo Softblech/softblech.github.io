@@ -9,6 +9,10 @@
     "Ja, es ist wahr: Es gibt endlich Merch! Das erste SOFTBLECH-Shirt, schwarz, mit unserem Logo in Chrom.":"Yes, it's true: merch is finally here! The first SOFTBLECH shirt, black, with our chrome logo.",
     "Im Moment gibt es die Vorbestellung aber exklusiv für Freunde und Bekannte, mit einem Code. Du willst auch einen? Schreib uns gern, wir schauen, was sich machen lässt.":"For now, pre-orders are exclusive to friends and family with a code. Want one too? Just write to us and we'll see what we can do.",
     "Post Wave aus Berlin":"Post wave from Berlin",
+    "How To Feel – die neue EP – out now":"How To Feel – the new EP – out now",
+    "Neue EP":"New EP","Zur EP":"To the EP","Mehr zur EP":"More about the EP","Anhören":"Listen",
+    "18. Dezember 2026 · 5 Songs · Prod. Leon Kaack":"December 18, 2026 · 5 songs · Prod. Leon Kaack",
+    "Unsere Debüt-EP: fünf Songs über eine Trennung. Keine Geschichte von vorne bis hinten, sondern eine Collage aus Gefühlen. Neu dabei ist der Opener „Nothing Left To Hide“.":"Our debut EP: five songs about a breakup. Not a story from start to finish, but a collage of feelings. New on it: the opener \"Nothing Left To Hide\".",
     "Zum Song":"To the song","Abspielen":"Play","Mehr zum Song":"More about the song","Reinhören":"Listen",
     "Neue Single":"New single","Debütsingle":"Debut single","Debüt":"Debut","2024 · Debüt":"2024 · Debut",
     "Ein Song über die Sehnsucht nach dem, was man nicht hat, selbst wenn man festhält, was man hat. Über Einsamkeit, die nicht verschwindet, nur weil jemand neben einem liegt.":
@@ -88,7 +92,7 @@
   var C={"Deutschland":"Germany","Österreich":"Austria","Schweiz":"Switzerland","Niederlande":"Netherlands","Dänemark":"Denmark","Frankreich":"France","Polen":"Poland","Belgien":"Belgium","Tschechien":"Czech Republic","Großbritannien":"United Kingdom"};
   function rules(t){
     var o=t;
-    t=t.replace(/^Neue Single · /,'New single · ').replace(/^Nächstes Konzert · /,'Next show · ');
+    t=t.replace(/^Neue Single · /,'New single · ').replace(/^Neue EP · /,'New EP · ').replace(/^Nächstes Konzert · /,'Next show · ');
     t=t.replace(/(\d{1,2})\.(\d{1,2})\.(\d{4})/g,function(_,d,m,y){return MN[+m-1]+' '+(+d)+', '+y});
     t=t.replace(/(\d{1,2})\. (Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember) (\d{4})/g,function(_,d,m,y){return MON[m]+' '+d+', '+y});
     t=t.replace(/(\d{1,2})\. (Jan\.|Feb\.|März|Apr\.|Mai|Juni|Juli|Aug\.|Sep\.|Okt\.|Nov\.|Dez\.) (\d{4})/g,function(_,d,m,y){return MS[m]+' '+d+', '+y});
